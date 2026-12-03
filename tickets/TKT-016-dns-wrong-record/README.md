@@ -55,28 +55,6 @@
 | 8 | `nslookup www.lab.local` | Server `198.51.100.10` answers `198.51.100.20` | **The DNS server itself has the wrong A record** |
 | 9 | Asked the web team about changes | Record re-created during a DNS cleanup the day before, with a typo (`.20` instead of `.10`) | Explains the timing |
 
-**PC1 – `tracert www.lab.local`:**
-
-```
-<!-- Paste your Packet Tracer output here -->
-```
-
-**Server – `ipconfig`:**
-
-```
-<!-- Paste your Packet Tracer output here -->
-```
-
-**PC1 – `nslookup www.lab.local`:**
-
-```
-<!-- Paste your Packet Tracer output here -->
-Server: [198.51.100.10]
-Address:  198.51.100.10
-
-Name:   www.lab.local
-Address:  198.51.100.20
-```
 
 **Screenshots:**
 
@@ -84,8 +62,8 @@ Address:  198.51.100.20
 ![Symptom](screenshots/01-symptom.png)
 
 *Server IP `198.51.100.10` vs `nslookup` answer `198.51.100.20`, and the wrong A record in the DNS service:*
-![Diagnosis](screenshots/02-diagnosis.png)
-
+![Diagnosis](screenshots/02a-diagnosis.png)
+![Diagnosis](screenshots/02b-diagnosis.png)
 ## 4. Root Cause
 
 During a DNS cleanup the previous day, the A record for `www.lab.local` was deleted and
