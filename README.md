@@ -72,6 +72,9 @@ like a real help desk ticket, followed by the full write-up.
 | [TKT-013](tickets/TKT-013-duplex-mismatch/) | Internet very slow, large downloads fail | 1–2 | `show interfaces` (duplex, errors) | ✅ Resolved |
 | [TKT-014](tickets/TKT-014-web-service-stopped/) | Website down, but the server still pings | 7 | `ping`, local browser test, server services | ✅ Resolved |
 | [TKT-015](tickets/TKT-015-dhcp-wrong-gateway/) | One user has no internet, coworker is fine | 3 / 7 | `ipconfig /all`, `show running-config \| section dhcp` | ✅ Resolved |
+| [TKT-016](tickets/TKT-016-dns-wrong-record/) | Website down for everyone, web team says server is fine | 7 | `tracert`, `nslookup`, server DNS records | ✅ Resolved |
+| [TKT-017](tickets/TKT-017-wrong-wan-ip/) | Nobody has internet this morning | 3 | `show ip interface brief`, `show ip route`, subnet check | ✅ Resolved |
+| [TKT-018](tickets/TKT-018-isp-outage-escalation/) | Whole office lost internet (ISP escalation) | 1–3 (provider) | triage, `tracert`, pings from R1 | ✅ Resolved |
 
 Status: ⬜ Planned · 🟨 In progress · ✅ Resolved & documented
 
@@ -92,6 +95,7 @@ templates/       Ticket template used for every write-up
 - Packet Tracer Simulation mode to follow packets (e.g. DHCP, DNS)
 - Clear incident documentation: evidence, root cause, resolution, verification
 - User communication through ticket closure notes
+- Escalating provider-side faults with evidence (TKT-018)
 
 ## Packet Tracer Limitations
 
